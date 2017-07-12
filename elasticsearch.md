@@ -1,0 +1,1 @@
+# [移步WIKI---  点我! 点我! 点我! ---](https://github.com/penghbpersonal/elasticsearch/wiki)
